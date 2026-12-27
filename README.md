@@ -1,35 +1,33 @@
-# 🕵️‍♂️ Italo Oliveira 
+# Italo Oliveira
 
-**`Data Science `**
+**Data Science & Decision Intelligence**
 
-Tenho 35 anos, sou graduado em Gestão Financeira e possuo especialização em **Data Science**. Estou iniciando minha atuação no mercado de tecnologia, com **foco em aplicar meus conhecimentos em dados**, inteligência artificial e mercado financeiro.
+Sou graduado em Gestão Financeira, com especialização em Data Science. Meu foco é conectar análise de dados, inteligência artificial e conhecimento financeiro para apoiar decisões de negócio.
 
-**`Conhecimentos`**
+Estou desenvolvendo minha atuação em tecnologia, com interesse em análise de dados, automação e aplicações de IA na gestão empresarial.
 
-* 📊 Data Science – análise de dados, estatística e machine learning
-* 🤖 Inteligência Artificial (AI) – fundamentos e aplicações práticas
-* 📝 Prompt Engineering – criação de interações eficientes com modelos de linguagem
-* 💼 Business & Mercado Financeiro – conceitos de gestão e finanças aplicados à tecnologia
+## Conhecimentos
 
-**`Tecnologias & Ferramentas`**
+- **Gestão Financeira** — fundamentos de finanças, indicadores e análise de resultados.
+- **Data Science** — análise exploratória de dados, estatística e fundamentos de aprendizado de máquina.
+- **Inteligência Artificial** — fundamentos de IA aplicada e uso de modelos de linguagem.
+- **Prompt Engineering** — elaboração e refinamento de instruções para modelos de linguagem.
 
-* 🐍 Python – análise de dados e automação
-* SQL – manipulação e gestão de bancos de dados
+## Tecnologias e ferramentas
 
-**`Interesses`**
+| Área | Ferramentas |
+| --- | --- |
+| Análise e automação | Python |
+| Consulta e organização de dados | SQL |
+| IA generativa | OpenAI e Gemini |
+| Integração de modelos de linguagem | LangChain (em estudo) |
 
-* Explorar como IA pode transformar o retorno sobre investimento no  mercado financeiro
-* Desenvolver projetos que unem ciência de dados e estratégia empresarial
-* Aprender continuamente e compartilhar conhecimento com a comunidade
----
-**Meu objetivo é aplicar meus conhecimentos em tecnologia e mercado financeiro para criar soluções inteligentes e inovadoras.**
+## Interesses
 
-## **Artigos**
-* O [arXiv](https://arxiv.org/) é um serviço de distribuição gratuita e um arquivo de acesso aberto com quase 2,4 milhões de artigos acadêmicos.
+- Aplicar dados à análise de rentabilidade e eficiência operacional.
+- Explorar métodos de previsão e otimização para decisões empresariais.
+- Aprofundar conhecimentos em IA aplicada e finanças.
 
-## 🛠️ Stack Tecnológico  
+## Contato
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org) [![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://deepmind.google/) [![GPT](https://img.shields.io/badge/GPT-412991?style=for-the-badge&logo=openai&logoColor=white)](https://platform.openai.com/docs/overview) [![LangChain](https://img.shields.io/badge/LangChain-0A0A0A?style=for-the-badge&logo=chainlink&logoColor=white)](https://docs.langchain.com/oss/python/langchain/overview) 
-
-
-
+Para conversar sobre oportunidades profissionais e consultoria, escreva para [profit.ivesti@gmail.com](mailto:profit.ivesti@gmail.com).
